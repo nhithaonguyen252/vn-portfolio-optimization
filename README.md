@@ -1,6 +1,6 @@
-# Optimal Portfolio Construction for 8 Vietnamese Stocks
+# Optimal Portfolio Construction for Vietnamese Stocks
 
-Group assignment, Financial Investment course, University of Economics and Law (VNU-HCM), Oct 2026.
+Group assignment
 
 ## Overview
 Built a Max Sharpe portfolio of 8 Vietnamese listed stocks (VCB, FPT, HPG, MWG, VNM, GAS, REE, GMD)
